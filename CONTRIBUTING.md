@@ -1,41 +1,17 @@
-# Contributing to Simple Interest Calculator
+Idi `CONTRIBUTING.md` ante - ee repo ki ela contribute cheyyalo cheppe rules file.
 
-Thank you for your interest in contributing!
+*Simple ga cheppalante:*
 
-All contributions, bug reports, bug fixes, documentation improvements, enhancements, and ideas are welcome.
+- *Bug dorikithe* - Issue open cheyyi, bug enti, ela vachindi, em ravali, em vachindi ani rayi
+- *Bug fix cheyyalante* - Fork cheyyi, kottha branch create cheyyi, fix chesi, `python simple_interest.py` tho test chesi, PR pampu
+- *Documentation* - Typo fix, README improve cheyyochu
+- *Kottha idea unte* - `enhancement` label tho Issue open cheyyi - compound interest, monthly calculation, GUI lanti ideas
 
-## How to Contribute
+*PR process:*
+1. Fork
+2. `git checkout -b feature/your-feature`
+3. Commit
+4. Push
+5. PR open cheyyi
 
-### 1. Bug Reports
-If you find a bug, please open an issue and include:
-- A clear description of the bug
-- Steps to reproduce it
-- Expected vs actual behavior
-- Your Python version and OS
-
-### 2. Bug Fixes
-- Fork the repository
-- Create a new branch for your fix
-- Make your changes
-- Test your changes with `python simple_interest.py`
-- Submit a Pull Request
-
-### 3. Documentation Improvements
-- Fix typos, improve README, add examples
-- All documentation improvements are welcome
-
-### 4. Enhancements and Ideas
-- Have an idea for a new feature? Open an issue with the label `enhancement`
-- Examples: Support for compound interest, monthly calculation, GUI version
-
-## Pull Request Process
-1. Fork the repo
-2. Create your branch: `git checkout -b feature/your-feature`
-3. Commit your changes: `git commit -m "Add your feature"`
-4. Push: `git push origin feature/your-feature`
-5. Open a Pull Request
-
-## Code of Conduct
-Please read our `CODE_OF_CONDUCT.md` before contributing. Be respectful and kind to everyone.
-
-Thank you for helping make this project better!
+*Ippudu danitho em cheyyali? Fork chesi PR cheyyala, leda idi chadivite chalu?*
